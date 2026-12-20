@@ -4,12 +4,16 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "code": "MODE=code tsx --env-file=.env src/agent.ts",
+    "llm": "MODE=llm tsx --env-file=.env src/agent.ts",
+    "hybrid": "MODE=hybrid tsx --env-file=.env src/agent.ts",
+    "typecheck": "tsc"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
+  "typecheck": "tsc",
   "dependencies": {
     "@google/adk": "^2.7.0",
     "@google/genai": "^3.12.0",

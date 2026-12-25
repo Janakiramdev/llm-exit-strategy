@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "code": "MODE=code tsx --env-file=.env src/agent.ts",
-    "llm": "MODE=llm tsx --env-file=.env src/agent.ts",
-    "hybrid": "MODE=hybrid tsx --env-file=.env src/agent.ts",
+    "bench:code": "MODE=code tsx --env-file=.env src/bench.ts",
+    "bench:llm": "MODE=llm tsx --env-file=.env src/bench.ts",
+    "bench:hybrid": "MODE=hybrid tsx --env-file=.env src/bench.ts",
     "typecheck": "tsc"
   },
   "keywords": [],
